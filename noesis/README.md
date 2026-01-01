@@ -1,0 +1,1 @@
+Saf akıl, bilinç, sezgi
